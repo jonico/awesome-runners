@@ -24,6 +24,7 @@ Additional security references for self-hosted runner deployments:
 
 - [GitHub Actions secure use reference](https://docs.github.com/actions/security-guides/security-hardening-for-github-actions) - GitHub's guidance for hardening workflows, secrets, permissions, and self-hosted runner usage.
 - [Harden-Runner](https://github.com/step-security/harden-runner) - Runtime security monitoring and egress control for GitHub Actions runners, including self-hosted runner deployments.
+- [Self-hosted GitHub Actions runners on a dedicated-vCPU cloud server](https://github.com/dcxv-com/dcxv-cli#self-hosted-github-actions-runners) - step-by-step guide for provisioning a runner host from the CLI, running the agent as an ephemeral single-use systemd service, and rebuilding the host with a reinstall between cycles.
 
 ### A word about self-hosted action runner images / virtual environments and how to test locally
 
